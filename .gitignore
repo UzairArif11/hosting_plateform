@@ -119,7 +119,6 @@ ecosystem.config.js.backup
 Dockerfile.backup
 
 # IDE and Editor files
-.vscode/
 .idea/
 *.swp
 *.swo
